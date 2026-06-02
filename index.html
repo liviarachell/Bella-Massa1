@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Bella Massa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Bella Massa</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="carrinho.html" target="_blank">Carrinho</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <div class="overlay"></div>
+    <div class="banner-conteudo">
+        <h1>Do grão à mesa</h1>
+        <p>Conheça nossos produtos artesanais e tradições culinárias</p>
+        <a href="#produtos" class="btn-banner">Mais produtos</a>
+    </div>
+</section>
+
+<section class="produtos" id="produtos">
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/14/80/83/148083a39d8ead6bc8c1335fcff07732.jpg">
+        <h3>Croissant Francês Light</h3>
+        <p>R$ 10,00</p>
+        <button onclick="addCarrinho('Croissant Francês Light', 10.00)">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/1200x/35/1a/d2/351ad29b168634df6b7ff5e8a45d4378.jpg">
+        <h3>Madame Bella Peito de Peru</h3>
+        <p>R$ 28,50</p>
+        <button onclick="addCarrinho('Madame Bella Peito de Peru', 28.50)">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/1200x/fb/83/f0/fb83f0fd74d79ea0f9e0d4a9557dd36d.jpg">
+        <h3>Massa Folhada com Frutas Vermelhas</h3>
+        <p>R$ 39,90</p>
+        <button onclick="addCarrinho('Massa Folhada com Frutas Vermelhas', 39.90)">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/b6/fb/e1/b6fbe19c8d3406da8d67bc5fbbaa8b64.jpg">
+        <h3>Porção de Frango Empanado</h3>
+        <p>R$ 28,90</p>
+        <button onclick="addCarrinho('Porção de Frango Empanado', 28.90)">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/1200x/3d/3e/8d/3d3e8d90ac664a2226e7f01d0fbbba66.jpg">
+        <h3>Coxinha de Frango com Queijo</h3>
+        <p>R$ 10,00</p>
+        <button onclick="addCarrinho('Coxinha de Frango com Queijo', 10.00)">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/236x/8c/36/9f/8c369f2457a4913b30084502428aebea.jpg">
+        <h3>Wraps de Frango</h3>
+        <p>R$ 28,50</p>
+        <button onclick="addCarrinho('Wraps de Frango', 28.50)">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/f1/2a/97/f12a979855aa0f1e957ae2dce99edf94.jpg">
+        <h3>Empadão de Frango</h3>
+        <p>R$ 39,90</p>
+        <button onclick="addCarrinho('Empadão de Frango', 39.90)">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/99/4b/79/994b7969f63885e106981be95675a9ae.jpg">
+        <h3>Omelete de Presunto com Queijo</h3>
+        <p>R$ 16,80</p>
+        <button onclick="addCarrinho('Omelete de Presunto com Queijo',16.80)">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/1200x/0e/43/83/0e4383cc1df9f46a87be4429e11ec84e.jpg">
+        <h3>Croissant Francês com Nutella e Banana</h3>
+        <p>R$ 20,90</p>
+        <button onclick="addCarrinho('Croissant Francês com Nutella e Banana', 20.90)">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/d2/72/0d/d2720dd476d875db3a9abe0f3bb103e6.jpg">
+        <h3>Rabanada com Doce de Leite</h3>
+        <p>R$ 16,80</p>
+        <button onclick="addCarrinho('Rabanada com Doce de Leite', 16.80)">Comprar</button>
+    </div>
+</section>
+
+<section class="resumo">
+    <h2 id="contador">Total de Produtos: 0</h2>
+    <h2 id="faturamento">Total do pedido: R$ 0,00</h2>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

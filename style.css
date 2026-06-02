@@ -1,0 +1,172 @@
+:root {
+    --primary: #6F4E37;       /* Marrom Café (Destaques, títulos, botões) */
+    --primary-hover: #523A28; /* Marrom Escuro (Hover) */
+    --secondary: #D2B48C;     /* Tom de Cevada/Doce de Leite (Gradientes e detalhes) */
+    --bg-light: #FDFBF7;      /* Off-white/Creme (Fundo da página) */
+    --text-dark: #3E2723;     /* Marrom quase preto (Texto principal) */
+    --shadow: 0 4px 12px rgba(62, 39, 35, 0.1); /* Sombra suave quente */
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, var(--bg-light), var(--secondary));
+    color: var(--text-dark);
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #fff;
+    box-shadow: var(--shadow);
+}
+
+header h1 {
+    color: var(--primary);
+    margin: 0;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+/* BANNER */
+.banner {
+    position: relative;
+    height: 500px;
+    background: url("https://i.pinimg.com/736x/e1/4d/48/e14d481e6d27a9c743b311d473ac3f0e.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0; /* Simplificação de top/left/width/height */
+    background: linear-gradient(to right, rgba(62, 39, 35, 0.7), rgba(0, 0, 0, 0.3));
+}
+
+.banner-conteudo {
+    position: relative;
+    color: white;
+    text-align: center;
+    max-width: 600px;
+}
+
+/* BOTÕES (Unificados) */
+.btn-banner, button {
+    display: inline-block;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 8px; /* Mantive o botão do card levemente diferente no raio se preferir */
+}
+
+.btn-banner:hover, button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* PRODUTOS */
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    width: 200px;
+    box-shadow: var(--shadow);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* LOGIN BOX */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.login-box {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid var(--secondary);
+    box-sizing: border-box;
+    outline-color: var(--primary);
+}
+
+.resumo{
+    background-color: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    border: 3px solid #8b4513;
+}
+
+.resumo h2{
+    color: #5c3a21;
+    margin: 12px 0;
+    font-size: 1.4rem;
+}
+
+#contador{
+    border-bottom: 2px solid #d2b48c;
+    padding-bottom: 15px;
+}
+
+#faturamento{
+    color: #8b4513;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
